@@ -1,0 +1,140 @@
+[
+  {
+    "id": "backend",
+    "category": "Backend & Frameworks",
+    "icon": "SiDjango",
+    "skills": [
+      {
+        "name": "Django & DRF",
+        "percentage": 95
+      },
+      {
+        "name": "FastAPI",
+        "percentage": 90
+      },
+      {
+        "name": "REST APIs",
+        "percentage": 92
+      },
+      {
+        "name": "Flask & Streamlit",
+        "percentage": 85
+      }
+    ]
+  },
+  {
+    "id": "databases",
+    "category": "Databases & Caching",
+    "icon": "SiPostgresql",
+    "skills": [
+      {
+        "name": "PostgreSQL",
+        "percentage": 92
+      },
+      {
+        "name": "MongoDB",
+        "percentage": 85
+      },
+      {
+        "name": "Redis",
+        "percentage": 82
+      },
+      {
+        "name": "ChromaDB & Qdrant",
+        "percentage": 80
+      }
+    ]
+  },
+  {
+    "id": "ai-ml",
+    "category": "AI & Machine Learning",
+    "icon": "SiBrain",
+    "skills": [
+      {
+        "name": "LangChain & LangGraph",
+        "percentage": 88
+      },
+      {
+        "name": "RAG Pipelines",
+        "percentage": 87
+      },
+      {
+        "name": "OpenAI & GPT APIs",
+        "percentage": 89
+      },
+      {
+        "name": "PyTorch & Scikit-learn",
+        "percentage": 83
+      }
+    ]
+  },
+  {
+    "id": "devops",
+    "category": "DevOps & Cloud",
+    "icon": "SiDocker",
+    "skills": [
+      {
+        "name": "Docker",
+        "percentage": 88
+      },
+      {
+        "name": "Kubernetes",
+        "percentage": 80
+      },
+      {
+        "name": "AWS & GCP",
+        "percentage": 82
+      },
+      {
+        "name": "CI/CD & GitHub Actions",
+        "percentage": 85
+      }
+    ]
+  },
+  {
+    "id": "languages",
+    "category": "Languages & Tools",
+    "icon": "SiPython",
+    "skills": [
+      {
+        "name": "Python",
+        "percentage": 96
+      },
+      {
+        "name": "SQL",
+        "percentage": 90
+      },
+      {
+        "name": "JavaScript & TypeScript",
+        "percentage": 75
+      },
+      {
+        "name": "Git & GitHub",
+        "percentage": 88
+      }
+    ]
+  },
+  {
+    "id": "specializations",
+    "category": "Specializations",
+    "icon": "SiOpencv",
+    "skills": [
+      {
+        "name": "Computer Vision",
+        "percentage": 84
+      },
+      {
+        "name": "NLP & Generative AI",
+        "percentage": 86
+      },
+      {
+        "name": "WebSocket Applications",
+        "percentage": 85
+      },
+      {
+        "name": "Agentic AI Systems",
+        "percentage": 82
+      }
+    ]
+  }
+]

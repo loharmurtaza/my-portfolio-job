@@ -1,0 +1,49 @@
+[
+  {
+    "id": "quantilytics",
+    "position": "Python / Django Developer",
+    "company": "Quantilytics",
+    "location": "Remote, UK",
+    "period": "June 2025 – Present",
+    "description": "Building and optimizing scalable backend services with advanced AI integration and cloud infrastructure.",
+    "highlights": [
+      "Developed **RESTful APIs** using Django REST Framework serving **1000+ daily active users**",
+      "Built AI-powered components with **RAG pipelines** and LLM integrations, **reducing customer support response time by 40%**",
+      "Optimized database queries, **improving response times by 50%** through indexing and query optimization",
+      "Implemented **JWT & OAuth authentication** with role-based access control across multiple services",
+      "Containerized applications with Docker and deployed on Kubernetes, **reducing deployment time by 60%**",
+      "Maintained **CI/CD** pipelines using GitHub Actions and Jenkins, automating testing and deployments"
+    ]
+  },
+  {
+    "id": "i3-pathfinder",
+    "position": "Python Developer",
+    "company": "i3 Pathfinder Solutions",
+    "location": "Karachi, PK",
+    "period": "July 2022 – September 2023",
+    "description": "Designed and implemented scalable backend solutions for multiple client-facing platforms with emphasis on code quality and performance.",
+    "highlights": [
+      "Built **production REST APIs** using Django DRF, handling **500K+ monthly requests**",
+      "Designed optimized **database schemas** in PostgreSQL and MongoDB, **reducing query latency by 35%**",
+      "Refactored legacy codebase, **improving performance by 45%** and reducing technical debt",
+      "Integrated **Stripe payment gateway**, reducing payment processing failures by **20%**",
+      "Implemented comprehensive **unit and integration tests**, achieving **85% code coverage**",
+      "Developed real-time features using **WebSockets** for appointment notifications with **99.5% uptime**"
+    ]
+  },
+  {
+    "id": "pso",
+    "position": "Mentorship Trainee",
+    "company": "Pakistan State Oil Company",
+    "location": "Karachi, PK",
+    "period": "September 2021 – July 2022",
+    "description": "Analyzed operational data and built predictive models for business intelligence and forecasting.",
+    "highlights": [
+      "Extracted and analyzed **datasets from SQL Server**, identifying **actionable insights**",
+      "Built machine learning models for sales forecasting with **90% accuracy**, enabling better inventory management",
+      "Performed feature engineering on **20+ variables**, improving model performance by **25%**",
+      "Automated data preprocessing pipelines, **reducing manual effort by 70%** and improving consistency",
+      "Created **5+ analytical dashboards** for executive reporting and decision-making"
+    ]
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "site": {
+    "title": "Ghulam Murtaza - Python/Django Developer",
+    "description": "Building scalable backend systems, AI-powered healthcare platforms, and real-time applications.",
+    "author": "Ghulam Murtaza",
+    "location": "Karachi, Pakistan",
+    "email": "loharmurtaza788@gmail.com",
+    "phone": "+92 317 3447972"
+  },
+  "hero": {
+    "title": "Python/Django Developer",
+    "subtitle": "Building scalable backend systems, AI-powered healthcare platforms, and real-time applications. 3+ years of professional experience with expertise in production-grade development.",
+    "experience": "3+ years professional",
+    "openTo": "Senior roles, Remote/Hybrid"
+  },
+  "stats": [
+    {
+      "id": "projects",
+      "number": "3+",
+      "label": "Major Projects"
+    },
+    {
+      "id": "publications",
+      "number": "2+",
+      "label": "Publications"
+    },
+    {
+      "id": "certifications",
+      "number": "8+",
+      "label": "Certifications"
+    },
+    {
+      "id": "committed",
+      "number": "100%",
+      "label": "Committed"
+    }
+  ],
+  "contact": {
+    "email": "loharmurtaza788@gmail.com",
+    "phone": "+92 317 3447972",
+    "location": "Karachi, Pakistan",
+    "social": [
+      {
+        "id": "github",
+        "label": "GitHub",
+        "url": "https://github.com/loharmurtaza",
+        "icon": "FaGithub"
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/murtaza788/",
+        "icon": "FaLinkedin"
+      },
+      {
+        "id": "orcid",
+        "label": "ORCiD",
+        "url": "https://orcid.org/0009-0008-8753-2179",
+        "icon": "FaOrcid"
+      },
+      {
+        "id": "email",
+        "label": "Email",
+        "url": "mailto:loharmurtaza788@gmail.com",
+        "icon": "FaEnvelope"
+      }
+    ]
+  },
+  "footer": "© 2026 Ghulam Murtaza. Open to opportunities. Let's connect and build something impactful together."
+}

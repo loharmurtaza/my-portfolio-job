@@ -1,0 +1,22 @@
+[
+  {
+    "id": "msc-iot",
+    "degree": "MSc Internet of Things & Wireless Technologies",
+    "institution": "Skolkovo Institute of Science & Technology",
+    "location": "Moscow, Russia",
+    "period": "September 2023 — June 2025",
+    "highlight": "CGPA: 3.46/4.0",
+    "coursework": "Deep Learning, Machine Learning, Computer Vision, Data Science, IoT",
+    "thesis": "Data Generation And Data Analysis of Parkinson's Disease Freezing of Gait Using Machine Learning"
+  },
+  {
+    "id": "be-mechatronics",
+    "degree": "BE Mechatronics Engineering",
+    "institution": "Mehran University of Engineering & Technology",
+    "location": "Jamshoro, Pakistan",
+    "period": "November 2016 — January 2021",
+    "highlight": "CGPA: 3.94/4.0 • Silver Medal",
+    "coursework": "Machine Intelligence, OOP, Data Structures, Robotics",
+    "thesis": "Development of Smart Wristband for Health Monitoring of Elderly People using IoT"
+  }
+]

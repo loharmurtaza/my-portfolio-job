@@ -1,0 +1,122 @@
+'use client';
+
+import { motion } from 'framer-motion';
+import projects from '@/data/projects.json';
+import { getIcon } from '@/lib/icons';
+import type { ProjectCategory } from '@/types';
+
+const Projects = () => {
+  const categoryVariants = {
+    hidden: { opacity: 0, y: 20 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: { duration: 0.6 },
+    },
+  };
+
+  const projectVariants = {
+    hidden: { opacity: 0, y: 20 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: { duration: 0.6 },
+    },
+    hover: {
+      y: -8,
+      transition: { duration: 0.3 },
+    },
+  };
+
+  const chipVariants = {
+    hidden: { opacity: 0, scale: 0.8 },
+    visible: {
+      opacity: 1,
+      scale: 1,
+      transition: { duration: 0.4 },
+    },
+  };
+
+  return (
+    <section id="projects" className="py-20 md:py-32">
+      <motion.div
+        initial={{ opacity: 0 }}
+        whileInView={{ opacity: 1 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.6 }}
+      >
+        <h2 className="section-title">Featured Projects</h2>
+
+        <div className="space-y-16 md:space-y-20">
+          {(projects as ProjectCategory[]).map((category, categoryIdx) => (
+            <motion.div
+              key={categoryIdx}
+              variants={categoryVariants}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: '-100px' }}
+            >
+              {/* Category label */}
+              <div className="mb-8 pb-4 border-b-2 border-gray-200 dark:border-gray-800">
+                <h3 className="text-sm md:text-base font-bold uppercase tracking-widest text-secondary-500">
+                  {category.category}
+                </h3>
+              </div>
+
+              {/* Projects grid */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+                {category.projects.map((project) => (
+                  <motion.div
+                    key={project.id}
+                    variants={projectVariants}
+                    initial="hidden"
+                    whileInView="visible"
+                    whileHover="hover"
+                    viewport={{ once: true, margin: '-100px' }}
+                    className="card p-6 md:p-8 relative overflow-hidden cursor-pointer group"
+                  >
+                    {/* Gradient overlay on hover */}
+                    <div className="absolute inset-0 bg-gradient-to-br from-primary-500/10 to-secondary-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+
+                    {/* Content */}
+                    <div className="relative z-10">
+                      {/* Icon */}
+                      <div className="text-4xl mb-4 text-primary-500 group-hover:text-secondary-500 transition-colors">
+                        {getIcon(project.icon)}
+                      </div>
+
+                      {/* Title */}
+                      <h3 className="text-lg md:text-xl font-bold mb-3 text-gray-900 dark:text-white group-hover:text-primary-500 transition-colors">
+                        {project.title}
+                      </h3>
+
+                      {/* Description */}
+                      <p className="text-sm md:text-base text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
+                        {project.description}
+                      </p>
+
+                      {/* Tech stack */}
+                      <div className="flex flex-wrap gap-2">
+                        {project.technologies.map((tech, idx) => (
+                          <motion.span
+                            key={idx}
+                            variants={chipVariants}
+                            className="inline-block bg-primary-500 text-white text-xs font-semibold px-3 py-1 rounded-full hover:bg-primary-600 transition-colors"
+                          >
+                            {tech}
+                          </motion.span>
+                        ))}
+                      </div>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </motion.div>
+    </section>
+  );
+};
+
+export default Projects;

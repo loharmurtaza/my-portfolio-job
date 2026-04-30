@@ -1,0 +1,26 @@
+[
+  {
+    "id": "quantilytics",
+    "position": "Python / Django Developer",
+    "company": "Quantilytics",
+    "location": "Remote, UK",
+    "period": "June 2025 – Present",
+    "description": "Developing and maintaining scalable backend services using Python, Django, and Django REST Framework. Designing optimized database schemas for PostgreSQL, MongoDB, and Qdrant. Building AI-powered components with RAG pipelines and LLM integrations. Implementing authentication mechanisms (JWT, OAuth) and maintaining CI/CD pipelines for streamlined deployment workflows."
+  },
+  {
+    "id": "i3-pathfinder",
+    "position": "Python Developer",
+    "company": "i3 Pathfinder Solutions",
+    "location": "Karachi, PK",
+    "period": "July 2022 – September 2023",
+    "description": "Built REST APIs and backend modules using Python and Django DRF. Implemented business logic and database models for various client-facing platforms. Performed database design, migrations, and CRUD operations with PostgreSQL and MongoDB. Fixed bugs, refactored legacy code, and improved application stability through testing and debugging."
+  },
+  {
+    "id": "pso",
+    "position": "Mentorship Trainee",
+    "company": "Pakistan State Oil Company",
+    "location": "Karachi, PK",
+    "period": "September 2021 – July 2022",
+    "description": "Retrieved and analyzed operational data from SQL Server using Python for business intelligence. Performed data preprocessing, feature engineering, and exploratory analysis to support predictive modeling. Built and evaluated classical machine learning models for sales trend analysis and forecasting."
+  }
+]

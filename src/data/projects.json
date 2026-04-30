@@ -1,0 +1,70 @@
+[
+  {
+    "category": "Healthcare & Telemedicine",
+    "projects": [
+      {
+        "id": "virtual-triage",
+        "title": "Virtual Triage 2.0",
+        "description": "Complete telemedicine platform rebuild. Real-time video consultations, appointment management, chatbot support, and Stripe payment integration.",
+        "icon": "FaHospital",
+        "technologies": ["Django", "Next.js", "WebSockets", "PostgreSQL", "Stripe"],
+        "link": "#"
+      },
+      {
+        "id": "ai-patient-triage",
+        "title": "AI Patient Triage Chatbot",
+        "description": "Production FastAPI backend powering LLM-driven symptom assessment with stateful multi-agent supervision, RAG pipelines, and token tracking.",
+        "icon": "FaRobot",
+        "technologies": ["FastAPI", "LangGraph", "OpenAI", "Kubernetes", "ChromaDB"],
+        "link": "#"
+      }
+    ]
+  },
+  {
+    "category": "Legal Services",
+    "projects": [
+      {
+        "id": "lawfully",
+        "title": "Lawfully Platform",
+        "description": "Legal consultation marketplace with secure authentication, RESTful APIs, role-based access control, and optimized appointment scheduling logic.",
+        "icon": "FaGavel",
+        "technologies": ["Django DRF", "JWT Auth", "PostgreSQL", "REST APIs"],
+        "link": "#"
+      }
+    ]
+  },
+  {
+    "category": "AI & Machine Learning",
+    "projects": [
+      {
+        "id": "parkinsons-detection",
+        "title": "Parkinson's Disease Detection",
+        "description": "Peer-reviewed research on Freezing of Gait detection using SVM classification and Doppelgänger-based synthetic data generation. Published in IEEE Access.",
+        "icon": "FaBrain",
+        "technologies": ["Python", "SVM", "Machine Learning", "IEEE"],
+        "link": "#"
+      }
+    ]
+  },
+  {
+    "category": "Computer Vision & Medical Imaging",
+    "projects": [
+      {
+        "id": "diabetic-retinopathy",
+        "title": "Diabetic Retinopathy Classification",
+        "description": "Deep learning pipeline for severity classification using CNNs and Vision Transformers (MedViT, Swin, EfficientNet) with attention-map visualizations.",
+        "icon": "FaEye",
+        "technologies": ["PyTorch", "Vision Transformers", "Flask", "Deep Learning"],
+        "link": "#"
+      },
+      {
+        "id": "retinal-vessel-segmentation",
+        "title": "Retinal Blood Vessel Segmentation",
+        "description": "Deep learning pipeline for automated retinal vessel segmentation using DRIVE dataset. Multi-architecture exploration for improved diagnostic assistance.",
+        "icon": "FaMicroscope",
+        "technologies": ["PyTorch", "Computer Vision", "Medical Imaging"],
+        "link": "#"
+      }
+    ]
+  }
+]
