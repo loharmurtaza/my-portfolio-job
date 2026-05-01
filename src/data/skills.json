@@ -48,7 +48,7 @@
   {
     "id": "ai-ml",
     "category": "AI & Machine Learning",
-    "icon": "SiBrain",
+    "icon": "FaBrain",
     "skills": [
       {
         "name": "LangChain & LangGraph",

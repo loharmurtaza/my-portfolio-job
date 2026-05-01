@@ -27,6 +27,7 @@ export interface ProjectItem {
   icon: string;
   technologies: string[];
   link: string;
+  githubRepo?: string;
 }
 
 export interface ProjectCategory {

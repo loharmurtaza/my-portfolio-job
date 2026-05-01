@@ -80,20 +80,38 @@ const Projects = () => {
 
                     {/* Content */}
                     <div className="relative z-10">
-                      {/* Icon */}
-                      <div className="text-4xl mb-4 text-primary-500 group-hover:text-secondary-500 transition-colors">
-                        {getIcon(project.icon)}
-                      </div>
+                      {/* Icon + Title Row */}
+                      <div className="flex gap-3">
+                        {/* Icon */}
+                        <div className="text-3xl text-primary-500 flex-shrink-0 group-hover:text-secondary-500 transition-colors">
+                          {getIcon(project.icon)}
+                        </div>
 
-                      {/* Title */}
-                      <h3 className="text-lg md:text-xl font-bold mb-3 text-gray-900 dark:text-white group-hover:text-primary-500 transition-colors">
-                        {project.title}
-                      </h3>
-
+                        {/* Title */}
+                        <h3 className="text-lg md:text-xl font-bold mb-3 text-gray-900 dark:text-white group-hover:text-primary-500 transition-colors">
+                          {project.title}
+                        </h3>
+                      </div>                    
+                      
                       {/* Description */}
                       <p className="text-sm md:text-base text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
                         {project.description}
                       </p>
+
+                      {/* GitHub Repo Link */}
+                      {project.githubRepo && (
+                        <div className="mb-6">
+                          <a
+                            href={project.githubRepo}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-2 text-primary-500 hover:text-primary-600 transition-colors text-sm font-semibold"
+                          >
+                            {getIcon('FaGithub')}
+                            View Repository
+                          </a>
+                        </div>
+                      )}
 
                       {/* Tech stack */}
                       <div className="flex flex-wrap gap-2">

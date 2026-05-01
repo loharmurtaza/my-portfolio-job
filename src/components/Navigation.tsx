@@ -52,9 +52,9 @@ const Navigation = () => {
             <div className="text-sm font-bold text-gray-900 dark:text-white leading-tight">
               Ghulam Murtaza
             </div>
-            <div className="text-xs text-primary-500 font-semibold">
+            {/* <div className="text-xs text-primary-500 font-semibold">
               Developer
-            </div>
+            </div> */}
           </button>
 
           {/* Right Side: Nav + Theme */}

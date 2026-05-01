@@ -40,6 +40,7 @@ export const iconMap: IconMap = {
   FaBrain: <FaBrain className="w-7 h-7" />,
   FaEye: <FaEye className="w-7 h-7" />,
   FaMicroscope: <FaMicroscope className="w-7 h-7" />,
+  FaLightbulb: <FaLightbulb className="w-7 h-7" />,
 
   // Skill icons
   SiDjango: <SiDjango className="w-5 h-5 mb-2" />,
@@ -61,7 +62,6 @@ export const iconMap: IconMap = {
   FaBriefcase: <FaBriefcase className="w-4 h-4" />,
   FaCalendarAlt: <FaCalendarAlt className="w-4 h-4" />,
   FaCode: <FaCode className="w-4 h-4" />,
-  FaLightbulb: <FaLightbulb className="w-4 h-4" />,
   FaCheckCircle: <FaCheckCircle className="w-4 h-4" />,
 };
 
