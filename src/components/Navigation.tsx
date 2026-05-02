@@ -25,8 +25,9 @@ const Navigation = () => {
   };
 
   const navLinks = [
-    { label: 'Skills', id: 'skills' },
     { label: 'Experience', id: 'experience' },
+    { label: 'Skills', id: 'skills' },
+    { label: 'Certifications', id: 'certifications' },
     { label: 'Projects', id: 'projects' },
     { label: 'Education', id: 'education' },
     { label: 'Contact', id: 'contact' },
@@ -50,7 +51,7 @@ const Navigation = () => {
             className="flex flex-col gap-0.5 hover:opacity-75 transition-opacity"
           >
             <div className="text-sm font-bold text-gray-900 dark:text-white leading-tight">
-              Ghulam Murtaza
+              Ghulam Murtaza - Python/Django Developer
             </div>
             {/* <div className="text-xs text-primary-500 font-semibold">
               Developer

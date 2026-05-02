@@ -2,6 +2,7 @@ import Navigation from '@/components/Navigation';
 import Hero from '@/components/Hero';
 import Stats from '@/components/Stats';
 import Skills from '@/components/Skills';
+import Certifications from '@/components/Certifications';
 import Experience from '@/components/Experience';
 import Projects from '@/components/Projects';
 import Education from '@/components/Education';
@@ -15,8 +16,9 @@ export default function Home() {
       <div className="container mx-auto px-4 md:px-6 lg:px-8">
         <Hero />
         <Stats />
-        <Skills />
         <Experience />
+        <Skills />
+        <Certifications />
         <Projects />
         <Education />
         <Contact />

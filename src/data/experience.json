@@ -4,15 +4,20 @@
     "position": "Python / Django Developer",
     "company": "Quantilytics",
     "location": "Remote, UK",
-    "period": "June 2025 – Present",
+    "period": "July 2025 – Present",
     "description": "Building and optimizing scalable backend services with advanced AI integration and cloud infrastructure.",
     "highlights": [
-      "Developed **RESTful APIs** using Django REST Framework serving **1000+ daily active users**",
-      "Built AI-powered components with **RAG pipelines** and LLM integrations, **reducing customer support response time by 40%**",
-      "Optimized database queries, **improving response times by 50%** through indexing and query optimization",
-      "Implemented **JWT & OAuth authentication** with role-based access control across multiple services",
-      "Containerized applications with Docker and deployed on Kubernetes, **reducing deployment time by 60%**",
-      "Maintained **CI/CD** pipelines using GitHub Actions and Jenkins, automating testing and deployments"
+      "Built AI-powered systems leveraging **RAG pipelines, LangGraph, and LLM integrations**, reducing customer support response time by **40%**",
+      "Developed and scaled backend services using **Python, Django, and Django REST Framework**, supporting data-driven applications with **1000+ daily active users**",
+      "Optimized backend performance through **query tuning, indexing, Redis caching, and asynchronous processing**, improving response times by **50%**",
+      "Integrated third-party services including **Stripe payment gateway**, reducing payment processing failures by **20%** and enabling seamless transactions",
+      "Implemented **real-time features using WebSockets**, achieving **99.5% uptime** for critical notifications and user interactions",
+      "Containerized and deployed applications using **Docker, Kubernetes, Google Cloud, and DigitalOcean**, reducing deployment time by **60%**",
+      "Designed and implemented **RESTful APIs** for internal systems and third-party integrations, improving **interoperability and data accessibility**",
+      "Implemented knowledge retrieval workflows using **document processing, embeddings, semantic search, and vector databases (Qdrant)** for contextual response generation",
+      "Developed modular services using **FastAPI** with integrations to **PostgreSQL, MongoDB, and Redis**, enabling caching, session memory, and performance optimization",
+      "Implemented **JWT and OAuth authentication** with role-based access control across multiple services",
+      "Maintained **CI/CD pipelines** using GitHub Actions and Jenkins, automating testing and deployments to improve release efficiency"
     ]
   },
   {
@@ -23,23 +28,25 @@
     "period": "July 2022 – September 2023",
     "description": "Designed and implemented scalable backend solutions for multiple client-facing platforms with emphasis on code quality and performance.",
     "highlights": [
-      "Built **production REST APIs** using Django DRF, handling **500K+ monthly requests**",
-      "Designed optimized **database schemas** in PostgreSQL and MongoDB, **reducing query latency by 35%**",
-      "Refactored legacy codebase, **improving performance by 45%** and reducing technical debt",
-      "Integrated **Stripe payment gateway**, reducing payment processing failures by **20%**",
-      "Implemented comprehensive **unit and integration tests**, achieving **85% code coverage**",
-      "Developed real-time features using **WebSockets** for appointment notifications with **99.5% uptime**"
+      "Built production-grade **REST APIs using Django REST Framework**, handling **100K+ monthly requests** across client-facing platforms",
+      "Refactored legacy codebase, **improving performance by 45%** and significantly reducing technical debt and system instability",
+      "Designed and optimized database schemas using **MySQL and PostgreSQL**, reducing query latency by **35%**",
+      "Developed backend modules and business logic using **Python and Django**, contributing to scalable application features and internal tools",
+      "Designed and implemented **RESTful APIs** for internal systems and third-party integrations, improving **interoperability and data accessibility**",
+      "Built reusable utilities and automation scripts to streamline development workflows and data processing tasks",
+      "Supported deployment processes, environment configuration, and version control using **Git**, ensuring smooth release cycles",
+      "Contributed to testing and quality assurance by implementing **unit and integration tests (85% coverage)** and supporting user acceptance testing"
     ]
   },
   {
     "id": "pso",
-    "position": "Mentorship Trainee",
+    "position": "Trainee Data Scientist",
     "company": "Pakistan State Oil Company",
     "location": "Karachi, PK",
     "period": "September 2021 – July 2022",
     "description": "Analyzed operational data and built predictive models for business intelligence and forecasting.",
     "highlights": [
-      "Extracted and analyzed **datasets from SQL Server**, identifying **actionable insights**",
+      "Extracted and analyzed **datasets from SQL Server**, identifying **actionable insights** and building predictive models for business intelligence and forecasting",
       "Built machine learning models for sales forecasting with **90% accuracy**, enabling better inventory management",
       "Performed feature engineering on **20+ variables**, improving model performance by **25%**",
       "Automated data preprocessing pipelines, **reducing manual effort by 70%** and improving consistency",

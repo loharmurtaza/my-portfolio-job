@@ -35,6 +35,14 @@ export interface ProjectCategory {
   projects: ProjectItem[];
 }
 
+export interface CertificationItem {
+  id: string;
+  title: string;
+  issuer: string;
+  date: string;
+  certificateLink: string;
+}
+
 export interface EducationItem {
   id: string;
   degree: string;

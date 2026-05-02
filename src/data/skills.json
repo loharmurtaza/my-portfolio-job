@@ -113,28 +113,5 @@
         "percentage": 88
       }
     ]
-  },
-  {
-    "id": "specializations",
-    "category": "Specializations",
-    "icon": "SiOpencv",
-    "skills": [
-      {
-        "name": "Computer Vision",
-        "percentage": 84
-      },
-      {
-        "name": "NLP & Generative AI",
-        "percentage": 86
-      },
-      {
-        "name": "WebSocket Applications",
-        "percentage": 85
-      },
-      {
-        "name": "Agentic AI Systems",
-        "percentage": 82
-      }
-    ]
   }
 ]
