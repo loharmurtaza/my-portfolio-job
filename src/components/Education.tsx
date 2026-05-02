@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import education from '@/data/education.json';
-import { FaAward, FaMapMarkerAlt, FaCalendarAlt, FaBook } from 'react-icons/fa';
+import { FaAward, FaMapMarkerAlt, FaCalendarAlt } from 'react-icons/fa';
 import type { EducationItem } from '@/types';
 
 const Education = () => {

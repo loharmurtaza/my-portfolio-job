@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import experience from '@/data/experience.json';
-import { FaBriefcase, FaMapMarkerAlt, FaCalendarAlt } from 'react-icons/fa';
+import { FaMapMarkerAlt, FaCalendarAlt } from 'react-icons/fa';
 import type { ExperienceItem } from '@/types';
 
 const parseHighlight = (text: string) => {

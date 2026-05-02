@@ -130,10 +130,10 @@ const Contact = () => {
           <motion.div variants={itemVariants} className="space-y-8">
             <div>
               <h3 className="text-2xl font-bold mb-2 text-gray-900 dark:text-white">
-                Let's Build Something Great
+                Let&apos;s Build Something Great
               </h3>
               <p className="text-gray-600 dark:text-gray-400">
-                I'm always interested in hearing about new projects and opportunities.
+                I&apos;m always interested in hearing about new projects and opportunities.
               </p>
             </div>
 
@@ -321,7 +321,7 @@ const Contact = () => {
                   {formState.success && (
                     <div className="bg-green-50 dark:bg-green-900/20 text-green-600 dark:text-green-400 px-4 py-3 rounded-lg text-sm flex items-center gap-2">
                       <FaCheck className="w-4 h-4" />
-                      Message sent successfully! I'll get back to you soon.
+                      Message sent successfully! I&apos;ll get back to you soon.
                     </div>
                   )}
 

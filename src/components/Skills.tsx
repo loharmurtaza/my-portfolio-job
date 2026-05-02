@@ -47,7 +47,7 @@ const Skills = () => {
       }, 300);
 
       return () => clearTimeout(timer);
-    }, [mounted]);
+    }, [mounted, percentage]);
 
     return (
       <div className="w-full h-1.5 bg-gray-200 dark:bg-gray-800 rounded-full overflow-hidden">
