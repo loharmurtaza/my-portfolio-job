@@ -1,11 +1,41 @@
 'use client';
 
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import projects from '@/data/projects.json';
 import { getIcon } from '@/lib/icons';
+import { FaChevronDown } from 'react-icons/fa';
 import type { ProjectCategory } from '@/types';
 
+const parseHighlight = (text: string) => {
+  const parts = text.split(/(\*\*.*?\*\*)/g);
+
+  return parts.map((part, idx) => {
+    if (part.startsWith('**') && part.endsWith('**')) {
+      const boldText = part.slice(2, -2);
+      return (
+        <span key={idx} className="font-bold text-primary-500">
+          {boldText}
+        </span>
+      );
+    }
+    return part;
+  });
+};
+
 const Projects = () => {
+  const [expandedProjects, setExpandedProjects] = useState<Set<string>>(new Set());
+
+  const toggleExpanded = (projectId: string) => {
+    const newExpanded = new Set(expandedProjects);
+    if (newExpanded.has(projectId)) {
+      newExpanded.delete(projectId);
+    } else {
+      newExpanded.add(projectId);
+    }
+    setExpandedProjects(newExpanded);
+  };
+
   const categoryVariants = {
     hidden: { opacity: 0, y: 20 },
     visible: {
@@ -97,6 +127,35 @@ const Projects = () => {
                       <p className="text-sm md:text-base text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
                         {project.description}
                       </p>
+
+                      {/* Show More Button */}
+                      {project.highlights && project.highlights.length > 0 && (
+                        <button
+                          onClick={() => toggleExpanded(project.id)}
+                          className="mb-4 inline-flex items-center gap-2 text-primary-500 hover:text-primary-600 transition-colors text-sm font-semibold"
+                        >
+                          {expandedProjects.has(project.id) ? 'Show Less' : 'Show More'}
+                          <FaChevronDown
+                            className={`w-3 h-3 transition-transform duration-300 ${
+                              expandedProjects.has(project.id) ? 'rotate-180' : ''
+                            }`}
+                          />
+                        </button>
+                      )}
+
+                      {/* Highlights */}
+                      {project.highlights &&
+                        project.highlights.length > 0 &&
+                        expandedProjects.has(project.id) && (
+                          <ul className="mb-6 space-y-2">
+                            {project.highlights.map((highlight, idx) => (
+                              <li key={idx} className="text-sm text-gray-600 dark:text-gray-400 flex gap-3">
+                                <span className="text-primary-500 font-bold mt-0.5">▸</span>
+                                <span>{parseHighlight(highlight)}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
 
                       {/* GitHub Repo Link */}
                       {project.githubRepo && (
