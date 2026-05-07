@@ -4,7 +4,7 @@
     "position": "Python / Django Developer",
     "company": "Quantilytics",
     "location": "Remote, UK",
-    "period": "July 2025 – Present",
+    "period": "July 2025 –– Present",
     "description": "Building and optimizing scalable backend services with advanced AI integration and cloud infrastructure.",
     "highlights": [
       "Built AI-powered systems leveraging **RAG pipelines, LangGraph, and LLM integrations**, reducing customer support response time by **40%**",
@@ -25,7 +25,7 @@
     "position": "Python Developer",
     "company": "i3 Pathfinder Solutions",
     "location": "Karachi, PK",
-    "period": "July 2022 – September 2023",
+    "period": "July 2022 –– September 2023",
     "description": "Designed and implemented scalable backend solutions for multiple client-facing platforms with emphasis on code quality and performance.",
     "highlights": [
       "Built production-grade **REST APIs using Django REST Framework**, handling **100K+ monthly requests** across client-facing platforms",
@@ -43,7 +43,7 @@
     "position": "Trainee Data Scientist",
     "company": "Pakistan State Oil Company",
     "location": "Karachi, PK",
-    "period": "September 2021 – July 2022",
+    "period": "September 2021 –– July 2022",
     "description": "Analyzed operational data and built predictive models for business intelligence and forecasting.",
     "highlights": [
       "Extracted and analyzed **datasets from SQL Server**, identifying **actionable insights** and building predictive models for business intelligence and forecasting",
@@ -51,6 +51,20 @@
       "Performed feature engineering on **20+ variables**, improving model performance by **25%**",
       "Automated data preprocessing pipelines, **reducing manual effort by 70%** and improving consistency",
       "Created **5+ analytical dashboards** for executive reporting and decision-making"
+    ]
+  },
+  {
+    "id": "pakistani-swedish",
+    "position": "Visiting Lecturer",
+    "company": "Pakistani Swedish Institute of Technology",
+    "location":"Karachi, PK",
+    "period": "January 2021 –– May 2021",
+    "description": "Delivered lectures in Electronics, Mechatronics, and Mathematics to DAE students, while supervising final-year technical projects.",
+    "highlights":[
+      "Taught **Electronics, Mechatronics, and Mathematics courses** to DAE students across morning and evening academic shifts, managing student engagement",
+      "Delivered **practical and theory-based instruction** in electronic systems, circuit analysis, automation, control systems, and applied mathematics",
+      "Supervised **final-year engineering projects**, guiding students through project planning, technical implementation, troubleshooting, documentation, and final evaluations",
+      "Mentored students on **problem-solving, analytical thinking, and hands-on engineering applications**, improving technical competency and project execution quality"
     ]
   }
 ]
