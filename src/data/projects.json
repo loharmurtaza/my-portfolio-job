@@ -47,7 +47,7 @@
     "projects": [
       {
         "id": "lawfully",
-        "title": "Lawfully Platform",
+        "title": "Lawfully",
         "description": "An enterprise-level legal consultation platform enabling secure attorney-client interactions with automated case scheduling, integrated billing systems, and intelligent deadline tracking across multiple user roles (clients, attorneys, law firm administrators).",
         "icon": "FaGavel",
         "technologies": ["Django DRF", "JWT Auth", "Audio Transcription", "PostgreSQL", "REST APIs"],
