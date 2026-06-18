@@ -7,17 +7,19 @@
     "period": "July 2025 –– Present",
     "description": "Building and optimizing scalable backend services with advanced AI integration and cloud infrastructure.",
     "highlights": [
-      "Built AI-powered systems leveraging **RAG pipelines, LangGraph, and LLM integrations**, reducing customer support response time by **40%**",
-      "Developed and scaled backend services using **Python, Django, and Django REST Framework**, supporting data-driven applications with **1000+ daily active users**",
-      "Optimized backend performance through **query tuning, indexing, Redis caching, and asynchronous processing**, improving response times by **50%**",
-      "Integrated third-party services including **Stripe payment gateway**, reducing payment processing failures by **20%** and enabling seamless transactions",
-      "Implemented **real-time features using WebSockets**, achieving **99.5% uptime** for critical notifications and user interactions",
-      "Containerized and deployed applications using **Docker, Kubernetes, Google Cloud, and DigitalOcean**, reducing deployment time by **60%**",
-      "Designed and implemented **RESTful APIs** for internal systems and third-party integrations, improving **interoperability and data accessibility**",
-      "Implemented knowledge retrieval workflows using **document processing, embeddings, semantic search, and vector databases (Qdrant)** for contextual response generation",
-      "Developed modular services using **FastAPI** with integrations to **PostgreSQL, MongoDB, and Redis**, enabling caching, session memory, and performance optimization",
-      "Implemented **JWT and OAuth authentication** with role-based access control across multiple services",
-      "Maintained **CI/CD pipelines** using GitHub Actions and Jenkins, automating testing and deployments to improve release efficiency"
+      "Developed and maintained scalable backend services using Python, Django, Django REST Framework, and FastAPI for production applications",
+      "Designed and implemented RESTful APIs supporting frontend applications, third-party integrations, and internal services",
+      "Built backend systems using PostgreSQL, MySQL, MongoDB, and Redis with optimized database queries, indexing, and caching strategies",
+      "Improved application performance through query optimization, asynchronous processing, and backend architecture improvements",
+      "Implemented secure authentication systems using JWT, OAuth, and role-based access control across multiple applications",
+      "Developed real-time backend features using WebSockets for notifications and interactive user workflows",
+      "Integrated external services including payment gateways and third-party APIs to improve application functionality",
+      "Built AI-enabled backend workflows using LLM integrations, RAG pipelines, LangChain, LangGraph, embeddings, and vector databases",
+      "Designed document processing and semantic search pipelines using Qdrant and vector-based retrieval systems",
+      "Containerized and deployed applications using Docker and Kubernetes on cloud platforms including GoogleCloud and DigitalOcean",
+      "Configured production environments using Linux servers, Nginx, Gunicorn, and deployment workflows",
+      "Maintained CI/CD pipelines using GitHub Actions and Jenkins for automated testing and deployments",
+      "Debugged production issues, optimized backend performance, and improved application reliability"
     ]
   },
   {
@@ -28,11 +30,11 @@
     "period": "September 2021 –– July 2022",
     "description": "Analyzed operational data and built predictive models for business intelligence and forecasting.",
     "highlights": [
-      "Extracted and analyzed **datasets from SQL Server**, identifying **actionable insights** and building predictive models for business intelligence and forecasting",
-      "Built machine learning models for sales forecasting with **90% accuracy**, enabling better inventory management",
-      "Performed feature engineering on **20+ variables**, improving model performance by **25%**",
-      "Automated data preprocessing pipelines, **reducing manual effort by 70%** and improving consistency",
-      "Created **5+ analytical dashboards** for executive reporting and decision-making"
+      "Extracted, processed, and analyzed large datasets using SQL and Python for business intelligence applications",
+      "Developed machine learning models for forecasting and predictive analytics",
+      "Performed feature engineering and data preprocessing to improve model performance",
+      "Automated data processing workflows, reducing manual analysis efforts",
+      "Created analytical dashboards and reports to support business decision-making"
     ]
   },
   {
@@ -43,10 +45,9 @@
     "period": "January 2021 –– May 2021",
     "description": "Delivered lectures in Electronics, Mechatronics, and Mathematics to DAE students, while supervising final-year technical projects.",
     "highlights":[
-      "Taught **Electronics, Mechatronics, and Mathematics courses** to DAE students across morning and evening academic shifts, managing student engagement",
-      "Delivered **practical and theory-based instruction** in electronic systems, circuit analysis, automation, control systems, and applied mathematics",
-      "Supervised **final-year engineering projects**, guiding students through project planning, technical implementation, troubleshooting, documentation, and final evaluations",
-      "Mentored students on **problem-solving, analytical thinking, and hands-on engineering applications**, improving technical competency and project execution quality"
+      "Delivered lectures and practical sessions covering programming fundamentals, electronics, automation, and engineering concepts",
+      "Supervised student projects involving technical implementation, troubleshooting, and documentation",
+      " Guided students in problem-solving, hands-on engineering practices, and improving technical competency and project execution quality"
     ]
   }
 ]
