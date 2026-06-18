@@ -11,11 +11,11 @@
         "link": "#",
         "githubRepo": "",
         "highlights": [
-          "Developed backend services for a healthcare platform supporting appointment management, user workflows, and real-time communication",
-          " Implemented secure authentication and multi-role access control for patients, doctors, clinics, and administrators",
-          "Designed REST APIs for scheduling, payments, notifications, and healthcare workflows",
-          "Improved backend efficiency through database optimization, caching, and API performance improvements",
-          "Implemented audit logging and secure data handling mechanisms for sensitive information"
+          "Developed backend services for a healthcare platform supporting **appointment management, user workflows,** and **real-time communication**",
+          "Implemented **secure authentication** and **multi-role access control** for patients, doctors, clinics, and administrators",
+          "Designed REST APIs for **scheduling, payments, notifications,** and **healthcare workflows**",
+          "Improved backend efficiency through **database optimization, caching,** and **API performance improvements**",
+          "Implemented **audit logging** and **secure data handling mechanisms** for sensitive information"
         ]
       },
       {
@@ -27,11 +27,11 @@
         "link": "#",
         "githubRepo": "",
         "highlights": [
-          "Developed an AI-powered backend system for medical assistance and appointment workflows",
-          "Built retrieval-augmented generation pipelines using document processing, embeddings, and vector search",
-          "Implemented session persistence and context-aware conversations using Redis-based memory systems",
-          "Designed FastAPI services integrating AI models with backend databases and external services",
-          "Optimized response handling and caching strategies to reduce unnecessary API processing"
+          "Developed an AI-powered backend system for **medical assistance** and **appointment workflows**",
+          "Built **retrieval-augmented generation pipelines** using **document processing, embeddings,** and **vector search**",
+          "Implemented **session persistence** and **context-aware conversations** using **Redis-based memory systems**",
+          "Designed **FastAPI services** integrating **AI models** with backend databases and external services",
+          "Optimized **response handling** and **caching strategies** to reduce unnecessary API processing"
         ]
       }
     ]
@@ -48,10 +48,10 @@
         "link": "#",
         "githubRepo": "",
         "highlights": [
-          "Built backend services for legal consultation workflows, user management, and automated billing systems",
-          "Developed APIs for document management, communication workflows, and user interactions",
-          "Implemented authentication, authorization, and database optimization for scalable usage",
-          "Integrated real-time communication features using WebSockets"
+          "Built backend services for **legal consultation workflows, user management,** and **automated billing systems**",
+          "Developed **APIs for document management, communication workflows,** and **user interactions**",
+          "Implemented **authentication, authorization,** and **database optimization** for scalable usage",
+          "Integrated **real-time communication** features using **WebSockets**"
         ]
       }
     ]
